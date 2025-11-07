@@ -16,7 +16,7 @@ Batch (Load Data)
 Internal System
 ```
 
-## Justification for AWS Services
+## Justification for AWS Services getting used
 
 - **AWS Lambda**: Serverless compute for scalable, cost-effective, and managed execution of code. No need to manage servers, scales automatically, and only incurs cost when invoked.
 - **DynamoDB**: Fully managed NoSQL database, ideal for fast, scalable, and reliable data storage and retrieval. Pay-per-request model optimizes cost for unpredictable workloads.
